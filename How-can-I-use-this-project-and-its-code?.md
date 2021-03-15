@@ -1,0 +1,1 @@
+This code can be used however you want, it is 100% open source and free to modify. I do not expect you to credit me but if you wish to then you are more than welcome! My aim was to make this as open source and free for anyone to access as possible. For full terms see the licence file in the repository.
